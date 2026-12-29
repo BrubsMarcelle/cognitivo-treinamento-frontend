@@ -22,7 +22,7 @@ services:
       dockerfile: Dockerfile.dev
     container_name: Frontend-Treinamento-Cognitivo
     ports:
-      - "4200:4200"
+      - "127.0.0.1:4200:4200"
     volumes:
       - .:/app
       - /app/node_modules
